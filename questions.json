@@ -251,6 +251,16 @@
                     "e[\"nom\"]"
                 ],
                 "answer": 3
+            },
+            {
+                "question": "Quelle ligne faut-il mettre à la place de ____ pour pouvoir utiliser randint et afficher True ?<pre><code>____\n\nde = randint(1, 6)\nprint(1 &lt;= de &lt;= 6)</code></pre>",
+                "options": [
+                    "import randint",
+                    "import random",
+                    "from randint import random",
+                    "from random import randint"
+                ],
+                "answer": 3
             }
         ]
     },
@@ -509,6 +519,19 @@
                     "a 1 b 3"
                 ],
                 "answer": 2
+            },
+            {
+                "question": "Quelles valeurs ce programme peut-il afficher ? (plusieurs réponses)<pre><code>from random import randint\n\nprint(randint(1, 6) + randint(1, 6))</code></pre>",
+                "options": [
+                    "13",
+                    "12",
+                    "1",
+                    "2"
+                ],
+                "answer": [
+                    1,
+                    3
+                ]
             }
         ]
     },
@@ -767,6 +790,19 @@
                     "karim 12"
                 ],
                 "answer": 2
+            },
+            {
+                "question": "Quelles valeurs ce programme peut-il afficher ? (plusieurs réponses)<pre><code>from random import randint\n\nprint(2 * randint(1, 3))</code></pre>",
+                "options": [
+                    "6",
+                    "3",
+                    "2",
+                    "8"
+                ],
+                "answer": [
+                    0,
+                    2
+                ]
             }
         ]
     },
@@ -1025,6 +1061,16 @@
                     "Une erreur"
                 ],
                 "answer": 1
+            },
+            {
+                "question": "Que faut-il mettre à la place de ____ pour afficher un élément au hasard, sans erreur et sans en oublier un ?<pre><code>from random import randint\n\nl = [\"a\", \"b\", \"c\"]\nprint(l[randint(____)])</code></pre>",
+                "options": [
+                    "0, len(l)",
+                    "1, len(l) - 1",
+                    "0, len(l) - 1",
+                    "1, len(l)"
+                ],
+                "answer": 2
             }
         ]
     },
@@ -1280,6 +1326,16 @@
                     "KeyError"
                 ],
                 "answer": 0
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>from random import randint\n\nprint(randint(5, 5))</code></pre>",
+                "options": [
+                    "Une erreur",
+                    "5",
+                    "4",
+                    "0"
+                ],
+                "answer": 1
             }
         ]
     },
@@ -1538,6 +1594,16 @@
                     "1"
                 ],
                 "answer": 1
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>from random import randint\n\nl = []\nfor i in range(10):\n    l.append(randint(1, 100))\nprint(len(l))</code></pre>",
+                "options": [
+                    "10",
+                    "9",
+                    "On ne peut pas savoir",
+                    "100"
+                ],
+                "answer": 0
             }
         ]
     },
@@ -1796,6 +1862,16 @@
                     "17 PEIP1"
                 ],
                 "answer": 2
+            },
+            {
+                "question": "Que faut-il mettre à la place de ____ pour chercher jusqu'à trouver le nombre secret et afficher True ?<pre><code>from random import randint\n\nsecret = randint(1, 100)\nessai = 0\nwhile ____:\n    essai = essai + 1\nprint(essai == secret)</code></pre>",
+                "options": [
+                    "essai != secret",
+                    "essai > secret",
+                    "secret != 0",
+                    "essai == secret"
+                ],
+                "answer": 0
             }
         ]
     },
@@ -2052,6 +2128,16 @@
                     "math 16 info 18",
                     "karim 12 lina 14",
                     "karim lina"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>from random import randint\n\nd = {\"nom\": \"karim\", \"note\": randint(0, 20)}\nprint(type(d[\"note\"]), len(d))</code></pre>",
+                "options": [
+                    "<class 'int'> 2",
+                    "<class 'float'> 2",
+                    "<class 'int'> 20",
+                    "<class 'str'> 2"
                 ],
                 "answer": 0
             }

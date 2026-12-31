@@ -2,7 +2,7 @@ let currentQuestionIndex = 0;
 let score = 0;
 let questions = [];
 let userResponses = {};
-let timeLeft = 4500; // 1 h 15 par examen
+let timeLeft = 0;
 document.addEventListener('DOMContentLoaded', function () {
     const questionContainer = document.getElementById('question-container');
     const submitButton = document.getElementById('submit-btn');
@@ -24,17 +24,20 @@ document.addEventListener('DOMContentLoaded', function () {
     fetch('questions.json')
         .then(response => response.json())
         .then(exams => {
-            const examList = document.getElementById('exam-list');
-            exams.forEach(exam => {
-                const button = document.createElement('button');
-                button.textContent = exam.titre;
-                button.addEventListener('click', () => startExam(exam));
-                examList.appendChild(button);
+            const examForm = document.getElementById('exam-form');
+            const examNumber = document.getElementById('exam-number');
+            examNumber.max = exams.length;
+            document.getElementById('exam-label').textContent = `Numéro de l'examen (1 à ${exams.length})`;
+            examForm.addEventListener('submit', event => {
+                event.preventDefault();
+                startExam(exams[examNumber.value - 1]);
             });
+            examForm.style.display = 'flex';
         });
 
     function startExam(exam) {
         questions = shuffleArray(exam.questions);
+        timeLeft = questions.length * 180; // 3 minutes par question
         document.getElementById('exam-title').textContent = exam.titre;
         document.querySelector('.start-quiz-area').style.display = 'none';
         document.querySelector('.quiz').style.display = 'initial';

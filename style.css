@@ -71,16 +71,23 @@ button:hover {
     flex-wrap: nowrap;
     display: flex;
 }
-#exam-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+#exam-form {
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
     gap: 12px;
-    margin: 20px 0;
+    margin: 24px 0;
 }
 
-#exam-list button {
+#exam-number {
+    width: 70px;
+    padding: 9px;
+    font-size: 1rem;
+}
+
+#exam-form button {
     margin: 0;
-    padding: 16px;
 }
 
 .quiz{
