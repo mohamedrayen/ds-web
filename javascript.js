@@ -2,7 +2,7 @@ let currentQuestionIndex = 0;
 let score = 0;
 let questions = [];
 let userResponses = {};
-let timeLeft = 300;
+let timeLeft = 7200; // 2 heures, comme le devoir
 document.addEventListener('DOMContentLoaded', function () {
     const questionContainer = document.getElementById('question-container');
     const submitButton = document.getElementById('submit-btn');
@@ -175,13 +175,13 @@ document.addEventListener('DOMContentLoaded', function () {
             resultHTML += `<h2>Question ${index + 1}: ${question.question}</h2>`;
             resultHTML += '<p><strong>Votre réponse:</strong>';
             if (userResponses[index] === undefined) {
-                resultHTML += "undefined"
+                resultHTML += " sans réponse"
                 resultHTML += '</p>';
                 resultHTML += '<p><i>Réponse correcte:';
                 resultHTML += typeof question.answer === 'string' ?
                     escapeHtml(question.answer) :
                     Array.isArray(question.answer) ?
-                        question.answer.map(correctIndex => question.options[correctIndex]).join(', ') :
+                        question.answer.map(correctIndex => escapeHtml(question.options[correctIndex])).join(', ') :
                         escapeHtml(question.options[question.answer])
                         + '</i>'
             }
@@ -201,7 +201,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     const sortedUserResponse = userResponses[index].slice().sort();
                     const sortedCorrectAnswer = question.answer.slice().sort();
                     // Check if sorted user response array matches sorted correct answer array
-                    const userResponseText = userResponses[index].map(responseIndex => question.options[responseIndex]).join(', ');
+                    const userResponseText = userResponses[index].map(responseIndex => escapeHtml(question.options[responseIndex])).join(', ');
                     resultHTML += userResponseText;
                     if (arraysEqual(sortedUserResponse, sortedCorrectAnswer)) {
                         score++;
@@ -209,7 +209,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
                         resultHTML += '</p>';
                         resultHTML += '<p><i>Réponse correcte:';
-                        resultHTML += question.answer.map(correctIndex => question.options[correctIndex]).join(', ') + '</i>';
+                        resultHTML += question.answer.map(correctIndex => escapeHtml(question.options[correctIndex])).join(', ') + '</i>';
                     }
 
                 } else {
@@ -255,6 +255,6 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     const escapeHtml = (unsafe) => {
-        return unsafe + "".replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+        return String(unsafe).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
     };
 });

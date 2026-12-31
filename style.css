@@ -75,7 +75,11 @@ button:hover {
     display: none;
 }
 
-.logo{
-    width: 150px;
-    position: absolute;
+pre {
+    padding: 12px;
+    background-color: #f4f4f4;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: normal;
+    overflow-x: auto;
 }
