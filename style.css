@@ -71,6 +71,18 @@ button:hover {
     flex-wrap: nowrap;
     display: flex;
 }
+#exam-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+#exam-list button {
+    margin: 0;
+    padding: 16px;
+}
+
 .quiz{
     display: none;
 }

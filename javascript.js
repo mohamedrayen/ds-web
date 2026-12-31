@@ -2,7 +2,7 @@ let currentQuestionIndex = 0;
 let score = 0;
 let questions = [];
 let userResponses = {};
-let timeLeft = 10800; // 3 heures
+let timeLeft = 3600; // 1 heure par examen
 document.addEventListener('DOMContentLoaded', function () {
     const questionContainer = document.getElementById('question-container');
     const submitButton = document.getElementById('submit-btn');
@@ -21,23 +21,26 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     });
 
-    const startButton = document.getElementById('start-quiz');
-
-    startButton.addEventListener('click', function(){
-        fetch('questions.json')
+    fetch('questions.json')
         .then(response => response.json())
-        .then(data => {
-            questions = data;
-            questions = shuffleArray(questions);
-            showQuestion();
-            startTimer();
-            document.querySelector('.start-quiz-area').style.display = 'none';
-            document.querySelector('.quiz').style.display = 'initial';
+        .then(exams => {
+            const examList = document.getElementById('exam-list');
+            exams.forEach(exam => {
+                const button = document.createElement('button');
+                button.textContent = exam.titre;
+                button.addEventListener('click', () => startExam(exam));
+                examList.appendChild(button);
+            });
         });
-    });
 
-    
-
+    function startExam(exam) {
+        questions = shuffleArray(exam.questions);
+        document.getElementById('exam-title').textContent = exam.titre;
+        document.querySelector('.start-quiz-area').style.display = 'none';
+        document.querySelector('.quiz').style.display = 'initial';
+        showQuestion();
+        startTimer();
+    }
 
     function startTimer() {
         const timerInterval = setInterval(() => {
@@ -229,7 +232,7 @@ document.addEventListener('DOMContentLoaded', function () {
         };
         resultHTML += '</ul>';
 
-        resultHTML = `<p>Vous avez obtenu ${score} sur ${questions.length} questions.</p>` + resultHTML;
+        resultHTML = `<p>Vous avez obtenu ${score} sur ${questions.length} questions.</p><button onclick="location.reload()">Choisir un autre examen</button>` + resultHTML;
         feedbackContainer.innerHTML = resultHTML;
         console.log("User Responses:", userResponses); 
 
