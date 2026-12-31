@@ -1,426 +1,611 @@
 [
     {
-        "question": "Quelles affirmations sur le langage Python sont vraies ? (plusieurs réponses)",
+        "question": "Qu'affiche ce programme ?<pre><code>print(7 + 3 * 2, (7 + 3) * 2)</code></pre>",
         "options": [
-            "Il est payant",
-            "Il est portable (multiplateforme)",
-            "Il est interprété",
-            "Il est orienté objet"
+            "13 20",
+            "20 20",
+            "13 13",
+            "20 13"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>print(17 // 5, 17 % 5, 17 / 5)</code></pre>",
+        "options": [
+            "3.4 2 3",
+            "3 2 3.4",
+            "2 3 3.4",
+            "3 2 3"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>print(2 ** 3, 10 - 6 / 2)</code></pre>",
+        "options": [
+            "8 7.0",
+            "8 7",
+            "8 2.0",
+            "6 7.0"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>print(5 &gt;= 5, 5 != 5, 3 &lt; 2)</code></pre>",
+        "options": [
+            "True True False",
+            "True False True",
+            "True False False",
+            "False False False"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>x = 7\nprint(x &gt; 0 and x &lt; 5, x &gt; 0 or x &lt; 5, not x == 7)</code></pre>",
+        "options": [
+            "True True False",
+            "False False True",
+            "False True False",
+            "False True True"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>d = {\"nom\": \"karim\", \"age\": 21}\nprint(\"a\" in \"karim\", 3 in [1, 2], \"karim\" in d)</code></pre>",
+        "options": [
+            "True True False",
+            "True False True",
+            "False False True",
+            "True False False"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Quelles expressions sont de type float ? (plusieurs réponses)",
+        "options": [
+            "float(\"3\")",
+            "8 / 2",
+            "7 // 2",
+            "int(3.9)"
+        ],
+        "answer": [
+            0,
+            1
+        ]
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>a = (1, 2)\nb = [1, 2]\nc = {\"x\": 1}\nprint(type(a).__name__, type(b).__name__, type(c).__name__)</code></pre>",
+        "options": [
+            "list tuple dict",
+            "list list dict",
+            "tuple dict list",
+            "tuple list dict"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>a = \"5\"\nprint(a * 3, int(a) * 3)</code></pre>",
+        "options": [
+            "15 15",
+            "555 555",
+            "Une erreur",
+            "555 15"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Quelles instructions provoquent une erreur après ce code ? (plusieurs réponses)<pre><code>t = (1, 2, 3)</code></pre>",
+        "options": [
+            "print(t[1])",
+            "t[0] = 5",
+            "print(len(t))",
+            "t.append(4)"
         ],
         "answer": [
             1,
-            2,
             3
         ]
     },
     {
-        "question": "En Python, qu'est-ce qui délimite un bloc d'instructions ?",
+        "question": "Qu'affiche ce programme ?<pre><code>for i in range(1, 10, 3):\n    print(i, end=\" \")</code></pre>",
         "options": [
-            "Les accolades { }",
-            "Le point-virgule ;",
-            "Les mots Début et Fin",
-            "L'indentation"
+            "1 4 7",
+            "3 6 9",
+            "1 4 7 10",
+            "1 3 6 9"
         ],
-        "answer": 3
+        "answer": 0
     },
     {
-        "question": "Quelle affirmation sur les algorithmes est vraie ?",
+        "question": "Qu'affiche ce programme ?<pre><code>ch = \"programme\"\nn = 0\nfor c in ch:\n    if c in \"aeiouy\":\n        n += 1\nprint(n)</code></pre>",
         "options": [
-            "Un algorithme s'écrit forcément en Python",
-            "Un algorithme est indépendant de tout langage de programmation",
-            "On écrit l'algorithme après avoir codé",
-            "Chaque ligne d'un algorithme correspond à une seule ligne de code"
-        ],
-        "answer": 1
-    },
-    {
-        "question": "Dans l'algorithme de mesure de l'accélération vu en cours, v1 et v2 sont deux vitesses mesurées à dt secondes d'intervalle. Quelle instruction calcule l'accélération ?",
-        "options": [
-            "acc ← v2 - v1 / dt",
-            "acc ← (v2 - v1) * dt",
-            "acc ← (v2 - v1) / dt",
-            "acc ← (v1 + v2) / dt"
-        ],
-        "answer": 2
-    },
-    {
-        "question": "Quelles pratiques sont recommandées dans le cours ? (plusieurs réponses)",
-        "options": [
-            "Séparer les fonctions du programme principal",
-            "Commenter le code",
-            "Choisir des noms explicites",
-            "Utiliser break dans les boucles"
-        ],
-        "answer": [
-            0,
-            1,
-            2
-        ]
-    },
-    {
-        "question": "Que signifie « typage dynamique » en Python ?",
-        "options": [
-            "Le type doit être déclaré avant l'affectation",
-            "Une variable garde toujours son premier type",
-            "Le type d'une variable n'a pas à être déclaré et peut changer",
-            "Toutes les variables sont des chaînes de caractères"
-        ],
-        "answer": 2
-    },
-    {
-        "question": "Quels noms de variables sont valides en Python ? (plusieurs réponses)",
-        "options": [
-            "x7",
-            "BigOne",
-            "8y",
-            "for",
-            "y_max"
-        ],
-        "answer": [
-            0,
-            1,
-            4
-        ]
-    },
-    {
-        "question": "Quel est le type de la valeur renvoyée par input() ?",
-        "options": [
-            "int",
-            "float",
-            "str",
-            "Cela dépend de ce que l'utilisateur saisit"
-        ],
-        "answer": 2
-    },
-    {
-        "question": "Qu'affiche ce programme ?<pre><code>print(17 // 5, 17 % 5)</code></pre>",
-        "options": [
-            "3.4 2",
-            "3.4 0",
-            "2 3",
-            "3 2"
-        ],
-        "answer": 3
-    },
-    {
-        "question": "Qu'affiche ce programme ?<pre><code>print(8 / 2)</code></pre>",
-        "options": [
-            "Une erreur",
-            "4.0",
-            "4",
-            "4,0"
-        ],
-        "answer": 1
-    },
-    {
-        "question": "Qu'affiche ce programme ?<pre><code>print(int(-15.56), round(-15.56))</code></pre>",
-        "options": [
-            "-16 -15",
-            "-16 -16",
-            "-15 -15",
-            "-15 -16"
-        ],
-        "answer": 3
-    },
-    {
-        "question": "Qu'affiche ce programme ?<pre><code>x = 3\nx **= 2\nprint(x)</code></pre>",
-        "options": [
-            "32",
-            "5",
             "9",
-            "6"
-        ],
-        "answer": 2
-    },
-    {
-        "question": "Quelles expressions valent False ? (plusieurs réponses)",
-        "options": [
-            "bool(\"\")",
-            "bool(\"0\")",
-            "bool(-1)",
-            "bool(0)",
-            "bool([])"
-        ],
-        "answer": [
-            0,
-            3,
-            4
-        ]
-    },
-    {
-        "question": "Qu'affiche ce programme ?<pre><code>a, b = 1, 2\na, b = b, a\nprint(a, b)</code></pre>",
-        "options": [
-            "1 2",
-            "1 1",
-            "2 2",
-            "2 1"
-        ],
-        "answer": 3
-    },
-    {
-        "question": "Quel opérateur teste si deux valeurs sont différentes ?",
-        "options": [
-            "!=",
-            "=!",
-            "==",
-            "not ="
-        ],
-        "answer": 0
-    },
-    {
-        "question": "Qu'affiche ce programme ?<pre><code>note = 12\nif note &gt;= 16:\n    print(\"A\")\nelif note &gt;= 10:\n    print(\"B\")\nelse:\n    print(\"C\")</code></pre>",
-        "options": [
-            "B",
-            "B puis C",
-            "A",
-            "C"
-        ],
-        "answer": 0
-    },
-    {
-        "question": "Quelles valeurs parcourt range(2, 10, 3) ?",
-        "options": [
-            "2, 3, 4, 5, 6, 7, 8, 9",
-            "2, 5, 8",
-            "2, 5, 8, 11",
-            "3, 6, 9"
-        ],
-        "answer": 1
-    },
-    {
-        "question": "Qu'affiche ce programme ?<pre><code>s = 0\nfor i in range(5):\n    s += i\nprint(s)</code></pre>",
-        "options": [
-            "4",
-            "10",
-            "6",
-            "15"
-        ],
-        "answer": 1
-    },
-    {
-        "question": "Qu'affiche ce programme ?<pre><code>n = 16\nc = 0\nwhile n &gt; 1:\n    n = n // 2\n    c += 1\nprint(c)</code></pre>",
-        "options": [
-            "16",
             "3",
-            "5",
-            "4"
-        ],
-        "answer": 3
-    },
-    {
-        "question": "Dans quel cas une boucle non bornée (while) est-elle la plus adaptée ?",
-        "options": [
-            "Quand le nombre d'itérations n'est pas connu à l'avance",
-            "Pour répéter exactement 10 fois un bloc",
-            "Pour parcourir tous les éléments d'une liste",
-            "Quand il n'y a aucune condition d'arrêt"
-        ],
-        "answer": 0
-    },
-    {
-        "question": "Algorithme d'Euclide : qu'affiche ce programme ?<pre><code>a, b = 48, 36\nwhile b != 0:\n    a, b = b, a % b\nprint(a)</code></pre>",
-        "options": [
-            "6",
-            "12",
-            "0",
-            "4"
+            "4",
+            "2"
         ],
         "answer": 1
     },
     {
-        "question": "Qu'affiche ce programme ?<pre><code>print(\"b-a-ba\".replace(\"a\", \"eu\"))</code></pre>",
-        "options": [
-            "beu-beu",
-            "b-eu-ba",
-            "b-a-ba",
-            "b-eu-beu"
-        ],
-        "answer": 3
-    },
-    {
-        "question": "Qu'affiche ce programme ?<pre><code>print(\";\".join([\"a\", \"b\", \"c\"]))</code></pre>",
-        "options": [
-            "['a', 'b', 'c']",
-            "a;b;c",
-            ";abc",
-            "abc"
-        ],
-        "answer": 1
-    },
-    {
-        "question": "Que renvoie la méthode find() quand la sous-chaîne cherchée est absente ?",
-        "options": [
-            "None",
-            "-1",
-            "0",
-            "Une erreur ValueError"
-        ],
-        "answer": 1
-    },
-    {
-        "question": "Qu'affiche ce programme ?<pre><code>print(\"L : {:.2f} m\".format(3.14159))</code></pre>",
-        "options": [
-            "L : 3.14159 m",
-            "L : 3.142 m",
-            "L : 3.1 m",
-            "L : 3.14 m"
-        ],
-        "answer": 3
-    },
-    {
-        "question": "Qu'affiche ce programme ?<pre><code>L = [1, 2, 3]\nL.insert(1, 5)\nprint(L)</code></pre>",
-        "options": [
-            "[1, 5, 2, 3]",
-            "[5, 1, 2, 3]",
-            "[1, 5, 3]",
-            "[1, 2, 3, 5]"
-        ],
-        "answer": 0
-    },
-    {
-        "question": "Qu'affiche ce programme ?<pre><code>L = [10, 20, 30]\nx = L.pop()\nprint(x, L)</code></pre>",
-        "options": [
-            "30 [10, 20]",
-            "10 [20, 30]",
-            "30 [10, 20, 30]",
-            "None [10, 20]"
-        ],
-        "answer": 0
-    },
-    {
-        "question": "Qu'affiche ce programme ?<pre><code>L = [3, 1, 2]\nprint(L.sort())</code></pre>",
-        "options": [
-            "[3, 1, 2]",
-            "[1, 2, 3]",
-            "Une erreur",
-            "None"
-        ],
-        "answer": 3
-    },
-    {
-        "question": "Qu'affiche ce programme ?<pre><code>print([x**2 for x in range(5) if x % 2 == 0])</code></pre>",
-        "options": [
-            "[0, 1, 4, 9, 16]",
-            "[0, 4, 16]",
-            "[1, 9]",
-            "[0, 2, 4]"
-        ],
-        "answer": 1
-    },
-    {
-        "question": "Quels types sont non mutables (non modifiables) ? (plusieurs réponses)",
-        "options": [
-            "dict",
-            "str",
-            "list",
-            "tuple"
-        ],
-        "answer": [
-            1,
-            3
-        ]
-    },
-    {
-        "question": "Soit d = {\"pomme\": 3, \"poire\": 5}. Quelles expressions renvoient 5 ? (plusieurs réponses)",
-        "options": [
-            "d[\"poire\"]",
-            "d[1]",
-            "d.get(\"poire\")",
-            "d.keys(\"poire\")"
-        ],
-        "answer": [
-            0,
-            2
-        ]
-    },
-    {
-        "question": "Une pile, utilisée pour le calcul en notation polonaise inversée (RPN), fonctionne selon quel principe ?",
-        "options": [
-            "L'ordre de sortie est aléatoire",
-            "Premier entré, premier sorti",
-            "Dernier entré, premier sorti",
-            "Le plus petit sort en premier"
-        ],
-        "answer": 2
-    },
-    {
-        "question": "Que vaut l'expression RPN : 3 4 + 2 * ?",
+        "question": "Qu'affiche ce programme ?<pre><code>l = [4, 12, 7, 20]\ns = 0\nfor e in l:\n    if e &gt; 10:\n        s += e\nprint(s)</code></pre>",
         "options": [
             "11",
-            "24",
-            "14",
-            "10"
+            "32",
+            "43",
+            "2"
         ],
-        "answer": 2
+        "answer": 1
     },
     {
-        "question": "Un algorithme glouton rend 48 centimes avec des pièces de 20, 10, 5, 2 et 1 en choisissant toujours la plus grande pièce possible. Combien de pièces rend-il ?",
+        "question": "Qu'affiche ce programme ?<pre><code>d = {\"nom\": \"karim\", \"age\": 21}\nfor k in d.keys():\n    print(k, end=\" \")</code></pre>",
         "options": [
-            "4",
-            "6",
-            "5",
-            "7"
-        ],
-        "answer": 2
-    },
-    {
-        "question": "Que renvoie une fonction qui ne contient pas d'instruction return ?",
-        "options": [
-            "0",
-            "Une erreur",
-            "None",
-            "False"
-        ],
-        "answer": 2
-    },
-    {
-        "question": "Variables locales et globales : qu'affiche ce programme ?<pre><code>x = 5\n\ndef f():\n    x = 10\n\nf()\nprint(x)</code></pre>",
-        "options": [
-            "5",
-            "None",
-            "10",
-            "Une erreur"
-        ],
-        "answer": 0
-    },
-    {
-        "question": "Quelle est la valeur décimale du nombre binaire 10110 ?",
-        "options": [
-            "26",
-            "20",
-            "44",
-            "22"
+            "0 1",
+            "nom karim age 21",
+            "karim 21",
+            "nom age"
         ],
         "answer": 3
     },
     {
-        "question": "Quelle est l'écriture binaire du nombre décimal 13 ?",
+        "question": "Qu'affiche ce programme ?<pre><code>d = {\"math\": 12, \"info\": 16, \"sport\": 14}\ns = 0\nfor v in d.values():\n    s += v\nprint(s / len(d))</code></pre>",
         "options": [
-            "1101",
-            "1011",
-            "1110",
-            "1001"
+            "42",
+            "14.0",
+            "14",
+            "Une erreur"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>d = {\"math\": 8, \"info\": 16, \"sport\": 10}\nfor k, v in d.items():\n    if v &gt;= 10:\n        print(k, end=\" \")</code></pre>",
+        "options": [
+            "math",
+            "info sport",
+            "info",
+            "16 10"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>x = 1\nwhile x &lt; 20:\n    x = x * 3\nprint(x)</code></pre>",
+        "options": [
+            "9",
+            "81",
+            "27",
+            "20"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>n = 253\ns = 0\nwhile n &gt; 0:\n    s += n % 10\n    n = n // 10\nprint(s)</code></pre>",
+        "options": [
+            "3",
+            "30",
+            "253",
+            "10"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>n = 14\nif n &gt;= 16:\n    print(\"Très bien\")\nelif n &gt;= 14:\n    print(\"Bien\")\nelif n &gt;= 10:\n    print(\"Passable\")\nelse:\n    print(\"Insuffisant\")</code></pre>",
+        "options": [
+            "Bien Passable",
+            "Bien",
+            "Très bien",
+            "Passable"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>x = 15\nif x &gt; 10:\n    print(\"A\", end=\" \")\nif x &gt; 5:\n    print(\"B\", end=\" \")\nelse:\n    print(\"C\", end=\" \")</code></pre>",
+        "options": [
+            "A",
+            "B",
+            "A C",
+            "A B"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>d = {\"nom\": \"karim\", \"age\": 21}\nd[\"age\"] = 50\nprint(d)</code></pre>",
+        "options": [
+            "Une erreur",
+            "{'nom': 'karim', 'age': 21, 'age': 50}",
+            "{'nom': 'karim', 'age': 50}",
+            "{'nom': 'karim', 'age': 21}"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>d = {\"nom\": \"karim\", \"age\": 21}\nd[\"ville\"] = \"Nancy\"\nd[\"age\"] += 1\nprint(len(d), d[\"age\"])</code></pre>",
+        "options": [
+            "3 22",
+            "3 21",
+            "2 22",
+            "4 22"
         ],
         "answer": 0
     },
     {
-        "question": "Quel mode de open() faut-il utiliser pour écrire dans un fichier texte en remplaçant son contenu ?",
+        "question": "Quelle erreur ce programme provoque-t-il ?<pre><code>d = {\"nom\": \"karim\", \"age\": 21}\nprint(d[\"note\"])</code></pre>",
         "options": [
-            "\"w\"",
-            "\"a\"",
-            "\"x\"",
-            "\"r\""
+            "IndexError",
+            "NameError",
+            "KeyError",
+            "SyntaxError"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Quelle ligne faut-il mettre à la place de ____ pour compter chaque lettre et afficher {'a': 3, 'n': 2} ?<pre><code>d = {}\nfor c in \"anana\":\n    if c in d:\n        ____\n    else:\n        d[c] = 1\nprint(d)</code></pre>",
+        "options": [
+            "d.append(c)",
+            "d[c] += 1",
+            "d[c] = 1",
+            "d += 1"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Que faut-il mettre à la place de ____ pour définir la fonction et afficher 5 ?<pre><code>____ somme(a, b):\n    return a + b\n\nprint(somme(2, 3))</code></pre>",
+        "options": [
+            "for",
+            "def",
+            "function",
+            "return"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>def f(x, y=2):\n    return x ** y\n\nprint(f(3), f(2, 3))</code></pre>",
+        "options": [
+            "9 9",
+            "6 6",
+            "9 8",
+            "Une erreur"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>def f(x):\n    print(x * 2, end=\" \")\n\na = f(5)\nprint(a)</code></pre>",
+        "options": [
+            "10",
+            "10 None",
+            "None",
+            "10 10"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Quelle expression faut-il mettre à la place de ____ pour que le programme affiche [2, 8] ?<pre><code>def est_pair(n):\n    return ____\n\nr = []\nfor e in [2, 5, 8, 11]:\n    if est_pair(e):\n        r.append(e)\nprint(r)</code></pre>",
+        "options": [
+            "n % 2 == 1",
+            "n // 2 == 0",
+            "n / 2",
+            "n % 2 == 0"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>a = [1, 2]\nb = [1, 2]\na.append([3, 4])\nb.extend([3, 4])\nprint(len(a), len(b))</code></pre>",
+        "options": [
+            "4 4",
+            "4 3",
+            "3 4",
+            "3 3"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>l = [5, 8, 5, 3]\nl.insert(1, 9)\nl.remove(5)\nprint(l)</code></pre>",
+        "options": [
+            "[5, 9, 8, 3]",
+            "[9, 8, 5, 3]",
+            "[9, 8, 3]",
+            "[5, 8, 5, 3]"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>l = [10, 20, 30, 40]\na = l.pop()\nb = l.pop(0)\nprint(a, b, l)</code></pre>",
+        "options": [
+            "40 10 [20, 30]",
+            "40 10 [10, 20, 30, 40]",
+            "40 20 [10, 30]",
+            "10 40 [20, 30]"
         ],
         "answer": 0
     },
     {
-        "question": "Quelle condition est nécessaire pour faire une recherche dichotomique dans une liste ?",
+        "question": "Qu'affiche ce programme ?<pre><code>l = [3, 1, 2]\nm = sorted(l)\nprint(l, m)</code></pre>",
         "options": [
-            "La liste doit être triée",
-            "La liste ne doit contenir que des entiers",
-            "La liste doit contenir un nombre pair d'éléments",
-            "La liste doit contenir moins de 100 éléments"
+            "[1, 2, 3] [3, 1, 2]",
+            "[3, 1, 2] None",
+            "[1, 2, 3] [1, 2, 3]",
+            "[3, 1, 2] [1, 2, 3]"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>l = [3, 1, 2]\nm = l.sort()\nprint(l, m)</code></pre>",
+        "options": [
+            "[1, 2, 3] [1, 2, 3]",
+            "[3, 1, 2] None",
+            "[1, 2, 3] None",
+            "[3, 1, 2] [1, 2, 3]"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Tri par sélection : que faut-il mettre à la place de ____ pour trier la liste dans l'ordre croissant ?<pre><code>l = [5, 3, 8, 1]\nfor i in range(len(l) - 1):\n    m = i\n    for j in range(i + 1, len(l)):\n        if ____:\n            m = j\n    l[i], l[m] = l[m], l[i]\nprint(l)</code></pre>",
+        "options": [
+            "l[j] > l[m]",
+            "l[i] < l[j]",
+            "l[j] < l[m]",
+            "j < m"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Voici le premier passage d'un tri par sélection. Qu'affiche ce programme ?<pre><code>l = [5, 3, 8, 1]\ni = 0\nm = i\nfor j in range(i + 1, len(l)):\n    if l[j] &lt; l[m]:\n        m = j\nl[i], l[m] = l[m], l[i]\nprint(l)</code></pre>",
+        "options": [
+            "[3, 5, 8, 1]",
+            "[1, 3, 8, 5]",
+            "[1, 3, 5, 8]",
+            "[1, 5, 3, 8]"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Tri par insertion : quelle ligne faut-il mettre à la place de ____ pour trier la liste ?<pre><code>l = [5, 3, 8, 1]\nfor i in range(1, len(l)):\n    x = l[i]\n    j = i\n    while j &gt; 0 and l[j - 1] &gt; x:\n        l[j] = l[j - 1]\n        j -= 1\n    ____\nprint(l)</code></pre>",
+        "options": [
+            "l[i] = x",
+            "l[j - 1] = x",
+            "x = l[j]",
+            "l[j] = x"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Liste dans un dictionnaire : qu'affiche ce programme ?<pre><code>d = {\"nom\": \"karim\", \"notes\": [12, 15, 9]}\nd[\"notes\"].append(18)\nprint(d[\"notes\"][1], len(d[\"notes\"]))</code></pre>",
+        "options": [
+            "15 3",
+            "15 4",
+            "12 4",
+            "12 3"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Dictionnaires dans une liste : qu'affiche ce programme ?<pre><code>l = [{\"nom\": \"karim\", \"age\": 21}, {\"nom\": \"lina\", \"age\": 19}]\nfor e in l:\n    if e[\"age\"] &lt; 20:\n        print(e[\"nom\"])</code></pre>",
+        "options": [
+            "lina",
+            "{'nom': 'lina', 'age': 19}",
+            "karim",
+            "19"
         ],
         "answer": 0
+    },
+    {
+        "question": "Tuples dans une liste : qu'affiche ce programme ?<pre><code>l = [(\"karim\", 12), (\"lina\", 17), (\"sami\", 9)]\nm = l[0]\nfor t in l:\n    if t[1] &gt; m[1]:\n        m = t\nprint(m[0])</code></pre>",
+        "options": [
+            "karim",
+            "17",
+            "('lina', 17)",
+            "lina"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Quelle expression faut-il mettre à la place de ____ pour afficher 48.7 ?<pre><code>d = {\"nancy\": {\"code\": 54, \"gps\": (48.7, 6.2)}}\nprint(____)</code></pre>",
+        "options": [
+            "d[\"nancy\"][0]",
+            "d[\"nancy\"][\"gps\"][0]",
+            "d[\"nancy\"][\"gps\"][1]",
+            "d[\"gps\"][0]"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>print(-3 + 5 * 2 ** 2)</code></pre>",
+        "options": [
+            "8",
+            "97",
+            "37",
+            "17"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>x = 10\nx += 5\nx //= 4\nx *= 2\nprint(x)</code></pre>",
+        "options": [
+            "6",
+            "7.5",
+            "30",
+            "7"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>print(3 == 3.0, \"3\" == 3, 4 &lt;= 3 or 2 != 1)</code></pre>",
+        "options": [
+            "True False True",
+            "True False False",
+            "True True True",
+            "False False True"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>print(True or False and False, not (True and False))</code></pre>",
+        "options": [
+            "True False",
+            "True True",
+            "False False",
+            "False True"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>print(str(12) + \"3\", int(\"12\") + 3)</code></pre>",
+        "options": [
+            "123 123",
+            "123 15",
+            "15 123",
+            "15 15"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Quelles expressions valent True ? (plusieurs réponses)",
+        "options": [
+            "5 in {\"a\": 5}",
+            "\"py\" in \"python\"",
+            "\"P\" in \"python\"",
+            "2 in (1, 2, 3)"
+        ],
+        "answer": [
+            1,
+            3
+        ]
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>for i in range(5, 0, -2):\n    print(i, end=\" \")</code></pre>",
+        "options": [
+            "4 2 0",
+            "5 3 1",
+            "5 4 3 2 1",
+            "5 3 1 -1"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>ch = \"abc\"\nr = \"\"\nfor c in ch:\n    r = c + r\nprint(r)</code></pre>",
+        "options": [
+            "c",
+            "cba",
+            "abc",
+            "aabbcc"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>for i in range(3):\n    for j in range(i):\n        print(i, j, end=\" / \")</code></pre>",
+        "options": [
+            "0 0 / 1 0 / 1 1 /",
+            "1 1 / 2 1 / 2 2 /",
+            "1 0 / 2 0 / 2 1 /",
+            "0 1 / 0 2 / 1 2 /"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Quelle condition faut-il mettre à la place de ____ pour afficher 3 2 1 ?<pre><code>n = 3\nwhile ____:\n    print(n, end=\" \")\n    n -= 1</code></pre>",
+        "options": [
+            "n < 0",
+            "n >= 0",
+            "n == 3",
+            "n > 0"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Quelle ligne faut-il mettre à la place de ____ pour afficher karim 12 puis lina 17 ?<pre><code>d = {\"karim\": 12, \"lina\": 17}\n____\n    print(k, v)</code></pre>",
+        "options": [
+            "for k, v in d.items():",
+            "for k, v in d:",
+            "for k, v in d.values():",
+            "for k, v in d.keys():"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>d = {\"a\": 1, \"b\": 2, \"c\": 3}\nx = d.pop(\"b\")\nprint(x, \"b\" in d, len(d))</code></pre>",
+        "options": [
+            "2 False 2",
+            "2 False 3",
+            "b False 2",
+            "2 True 3"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>d = {\"karim\": 12, \"lina\": 17, \"sami\": 9}\nr = []\nfor k, v in d.items():\n    if v &gt;= 10:\n        r.append(k)\nprint(r)</code></pre>",
+        "options": [
+            "[12, 17]",
+            "['karim', 'lina']",
+            "[('karim', 12), ('lina', 17)]",
+            "['sami']"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>def signe(x):\n    if x &gt; 0:\n        return 1\n    elif x &lt; 0:\n        return -1\n    return 0\n\nprint(signe(-4) + signe(0) + signe(9))</code></pre>",
+        "options": [
+            "1",
+            "-1",
+            "5",
+            "0"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>def ajoute(l, x):\n    l.append(x)\n\na = [1, 2]\najoute(a, 3)\nprint(a)</code></pre>",
+        "options": [
+            "[1, 2]",
+            "[1, 2, 3]",
+            "None",
+            "[3]"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>def mini_maxi(l):\n    return min(l), max(l)\n\na, b = mini_maxi([4, 9, 2])\nprint(b - a)</code></pre>",
+        "options": [
+            "(2, 9)",
+            "5",
+            "7",
+            "-7"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Qu'affiche ce programme ?<pre><code>l = [\"kiwi\", \"ananas\", \"poire\"]\nprint(sorted(l, reverse=True))</code></pre>",
+        "options": [
+            "['poire', 'ananas', 'kiwi']",
+            "['ananas', 'kiwi', 'poire']",
+            "['ananas', 'poire', 'kiwi']",
+            "['poire', 'kiwi', 'ananas']"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Tri par insertion arrêté après deux passages : qu'affiche ce programme ?<pre><code>l = [5, 3, 8, 1]\nfor i in range(1, 3):\n    x = l[i]\n    j = i\n    while j &gt; 0 and l[j - 1] &gt; x:\n        l[j] = l[j - 1]\n        j -= 1\n    l[j] = x\nprint(l)</code></pre>",
+        "options": [
+            "[1, 3, 8, 5]",
+            "[3, 5, 8, 1]",
+            "[1, 3, 5, 8]",
+            "[5, 3, 8, 1]"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Tuples, listes et dictionnaires imbriqués : qu'affiche ce programme ?<pre><code>d = {\"PEIP1\": [{\"nom\": \"karim\", \"notes\": (12, 15)}, {\"nom\": \"lina\", \"notes\": (17, 14)}]}\nprint(d[\"PEIP1\"][1][\"notes\"][0])</code></pre>",
+        "options": [
+            "12",
+            "15",
+            "14",
+            "17"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Listes dans un tuple : qu'affiche ce programme ?<pre><code>t = ([1, 2], [3, 4])\nt[0].append(5)\nprint(t, len(t))</code></pre>",
+        "options": [
+            "Une erreur",
+            "([1, 2, 5], [3, 4]) 2",
+            "([1, 2], [3, 4]) 2",
+            "([1, 2], [3, 4], 5) 3"
+        ],
+        "answer": 1
     }
 ]

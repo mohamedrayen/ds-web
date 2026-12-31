@@ -2,7 +2,7 @@ let currentQuestionIndex = 0;
 let score = 0;
 let questions = [];
 let userResponses = {};
-let timeLeft = 7200; // 2 heures, comme le devoir
+let timeLeft = 10800; // 3 heures : 3 minutes par question
 document.addEventListener('DOMContentLoaded', function () {
     const questionContainer = document.getElementById('question-container');
     const submitButton = document.getElementById('submit-btn');
