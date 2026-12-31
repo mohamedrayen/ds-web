@@ -2,7 +2,7 @@ let currentQuestionIndex = 0;
 let score = 0;
 let questions = [];
 let userResponses = {};
-let timeLeft = 0;
+let timeLeft = 4500; // 1 h 15 par examen
 document.addEventListener('DOMContentLoaded', function () {
     const questionContainer = document.getElementById('question-container');
     const submitButton = document.getElementById('submit-btn');
@@ -35,7 +35,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
     function startExam(exam) {
         questions = shuffleArray(exam.questions);
-        timeLeft = questions.length * 180; // 3 minutes par question
         document.getElementById('exam-title').textContent = exam.titre;
         document.querySelector('.start-quiz-area').style.display = 'none';
         document.querySelector('.quiz').style.display = 'initial';
