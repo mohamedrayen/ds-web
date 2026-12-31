@@ -24,15 +24,13 @@ document.addEventListener('DOMContentLoaded', function () {
     fetch('questions.json')
         .then(response => response.json())
         .then(exams => {
-            const examForm = document.getElementById('exam-form');
-            const examNumber = document.getElementById('exam-number');
-            examNumber.max = exams.length;
-            document.getElementById('exam-label').textContent = `Numéro de l'examen (1 à ${exams.length})`;
-            examForm.addEventListener('submit', event => {
-                event.preventDefault();
-                startExam(exams[examNumber.value - 1]);
+            const examList = document.getElementById('exam-list');
+            exams.forEach(exam => {
+                const button = document.createElement('button');
+                button.textContent = exam.titre;
+                button.addEventListener('click', () => startExam(exam));
+                examList.appendChild(button);
             });
-            examForm.style.display = 'flex';
         });
 
     function startExam(exam) {
