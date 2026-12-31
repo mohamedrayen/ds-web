@@ -1243,5 +1243,623 @@
                 "answer": 1
             }
         ]
+    },
+    {
+        "titre": "Examen 7 (TD)",
+        "questions": [
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>a = 9\na = a / 2\nprint(a, type(a))</code></pre>",
+                "options": [
+                    "4 <class 'int'>",
+                    "4 <class 'float'>",
+                    "4.5 <class 'float'>",
+                    "4.5 <class 'int'>"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>print(13 % 3, 13 // 3, 2 ** 3)</code></pre>",
+                "options": [
+                    "4.33 4 8",
+                    "1 4 8",
+                    "4 1 8",
+                    "1 4 6"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>a = \"bon\"\nb = \"jour\"\nc = a + b\nprint(c, \"nj\" in c, \"Bon\" in c)</code></pre>",
+                "options": [
+                    "bonjour True True",
+                    "bonjour True False",
+                    "bon jour False False",
+                    "bonjour False False"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Recherche du PGCD : que faut-il mettre à la place de ____ pour afficher 12 ?<pre><code>a = 84\nb = 36\nr = b\nwhile r != 0:\n    pgcd = r\n    r = ____\n    a = b\n    b = r\nprint(pgcd)</code></pre>",
+                "options": [
+                    "a / b",
+                    "a % b",
+                    "b % a",
+                    "a // b"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>L1 = [1, 2, 3, 4]\nprint(L1[1:3], L1[:2], L1[-2])</code></pre>",
+                "options": [
+                    "[2, 3] [1, 2] 3",
+                    "[2, 3] [1, 2] 2",
+                    "[2, 3, 4] [1, 2, 3] 4",
+                    "[1, 2, 3] [1, 2] 3"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>L2 = [\"a\", \"b\", \"c\"]\nL3 = L2\nL4 = L2[:]\ndel L3[1]\nprint(len(L2), len(L3), len(L4))</code></pre>",
+                "options": [
+                    "3 2 2",
+                    "2 2 3",
+                    "2 2 2",
+                    "3 2 3"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Minimum et toutes ses positions : quelle ligne faut-il mettre à la place de ____ pour afficher 1 [2, 4] ?<pre><code>l = [6, 3, 1, 8, 1]\nmini = l[0]\npositions = [0]\nfor i in range(1, len(l)):\n    if l[i] &lt; mini:\n        mini = l[i]\n        ____\n    elif l[i] == mini:\n        positions.append(i)\nprint(mini, positions)</code></pre>",
+                "options": [
+                    "positions = i",
+                    "positions.append(i)",
+                    "positions = [i]",
+                    "positions = [l[i]]"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>d = {}\nfor lettre in \"exemple\":\n    if lettre in d:\n        d[lettre] += 1\n    else:\n        d[lettre] = 1\nprint(d[\"e\"], len(d))</code></pre>",
+                "options": [
+                    "3 7",
+                    "1 5",
+                    "3 5",
+                    "2 5"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>def conversion_kmh_ms(v_kmh):\n    v_ms = v_kmh / 3.6\n    return v_ms\n\nprint(conversion_kmh_ms(36))</code></pre>",
+                "options": [
+                    "10",
+                    "129.6",
+                    "v_ms",
+                    "10.0"
+                ],
+                "answer": 3
+            },
+            {
+                "question": "Quelle erreur ce programme provoque-t-il ?<pre><code>def f():\n    v = 10\n    return v\n\nf()\nprint(v)</code></pre>",
+                "options": [
+                    "TypeError",
+                    "NameError",
+                    "ValueError",
+                    "KeyError"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>def nombre_de_mots(phrase):\n    n = 0\n    for c in phrase:\n        if c == \" \":\n            n += 1\n    if phrase[-1] == \".\":\n        n += 1\n    return n\n\nprint(nombre_de_mots(\"Il fait beau !\"), nombre_de_mots(\"Il fait très beau.\"))</code></pre>",
+                "options": [
+                    "3 4",
+                    "2 3",
+                    "4 4",
+                    "3 3"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Conversion binaire vers base 10 : que faut-il mettre à la place de ____ pour afficher 6 ?<pre><code>def conv_binaire_base10(nbinaire):\n    n10 = 0\n    nbits = len(nbinaire)\n    for i in range(nbits):\n        n10 += ____\n    return n10\n\nprint(conv_binaire_base10(\"110\"))</code></pre>",
+                "options": [
+                    "int(nbinaire[nbits - 1 - i]) * i**2",
+                    "int(nbinaire[nbits - 1 - i]) * 2**i",
+                    "int(nbinaire[i]) * 2**i",
+                    "nbinaire[nbits - 1 - i] * 2**i"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Tableau à 2 dimensions : qu'affiche ce programme ?<pre><code>t = [[\"beta\", \"b\", 12, 11, 5],\n     [\"alpha\", \"a\", 4, 6, 13],\n     [\"gamma\", \"g\", 15, 8, 11]]\nprint(t[1][3], t[0][0], len(t))</code></pre>",
+                "options": [
+                    "6 beta 3",
+                    "4 beta 3",
+                    "11 alpha 3",
+                    "6 beta 5"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>with open(\"f.txt\", \"w\") as f:\n    f.write(\"un\")\nwith open(\"f.txt\", \"a\") as f:\n    f.write(\"deux\")\nwith open(\"f.txt\", \"r\") as f:\n    print(f.read())</code></pre>",
+                "options": [
+                    "un\ndeux",
+                    "deux",
+                    "undeux",
+                    "un"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>with open(\"f.txt\", \"w\") as f:\n    f.write(\"Bonjour\\nCa va?\\n\")\nwith open(\"f.txt\", \"r\") as f:\n    print(f.readlines())</code></pre>",
+                "options": [
+                    "['Bonjour\\n', 'Ca va?\\n']",
+                    "Bonjour\nCa va?",
+                    "['Bonjour', 'Ca va?']",
+                    "['Bonjour\\nCa va?\\n']"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>mois = {\"01\": \"janvier\", \"02\": \"février\", \"03\": \"mars\"}\ndate = \"202602\"\nprint(mois[date[4:]], date[:4])</code></pre>",
+                "options": [
+                    "février 202602",
+                    "02 2026",
+                    "février 2026",
+                    "janvier 2026"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>def recherche_occurrences(table, valeur):\n    positions = []\n    for i in range(len(table)):\n        if table[i] == valeur:\n            positions.append(i)\n    return positions\n\nprint(recherche_occurrences([5, 8, 5, 2, 5], 5), recherche_occurrences([1, 2], 7))</code></pre>",
+                "options": [
+                    "[5, 5, 5] []",
+                    "[0, 2, 4] None",
+                    "[1, 3, 5] []",
+                    "[0, 2, 4] []"
+                ],
+                "answer": 3
+            },
+            {
+                "question": "Maximum avec &gt;= au lieu de &gt; : qu'affiche ce programme ?<pre><code>t = [3, 9, 4, 9]\nm = t[0]\np = 0\nfor i in range(len(t)):\n    if t[i] &gt;= m:\n        m = t[i]\n        p = i\nprint(m, p)</code></pre>",
+                "options": [
+                    "9 4",
+                    "3 0",
+                    "9 3",
+                    "9 1"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "On divise l'intervalle de recherche par 2 à chaque tour. Qu'affiche ce programme ?<pre><code>inf = 0\nsup = 8\nn = 0\nwhile sup - inf &gt; 1:\n    milieu = (inf + sup) // 2\n    sup = milieu\n    n += 1\nprint(n)</code></pre>",
+                "options": [
+                    "4",
+                    "8",
+                    "3",
+                    "7"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Minimum d'une colonne : qu'affiche ce programme ?<pre><code>table = [[1, 9, 3], [4, 2, 8], [7, 5, 6]]\nm = table[0][1]\nfor ligne in table:\n    if ligne[1] &lt; m:\n        m = ligne[1]\nprint(m)</code></pre>",
+                "options": [
+                    "2",
+                    "4",
+                    "1",
+                    "3"
+                ],
+                "answer": 0
+            }
+        ]
+    },
+    {
+        "titre": "Examen 8 (TD)",
+        "questions": [
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>a = 5\nb = 6\na = b\nb = 7\nprint(a, b)</code></pre>",
+                "options": [
+                    "6 7",
+                    "6 6",
+                    "7 7",
+                    "5 7"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "L'utilisateur tape 7. Qu'affiche ce programme ?<pre><code>a = input(\"donner un nombre : \")\nprint(a + a, int(a) + int(a))</code></pre>",
+                "options": [
+                    "77 14",
+                    "Une erreur",
+                    "77 77",
+                    "14 14"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>i = 0\nwhile i &lt; 5:\n    i = i + 2\nprint(i)</code></pre>",
+                "options": [
+                    "4",
+                    "6",
+                    "5",
+                    "0 2 4"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Jeu du plus ou moins : qu'affiche ce programme ?<pre><code>secret = 37\nfor e in [50, 25, 37]:\n    if e &gt; secret:\n        print(\"moins\", end=\" \")\n    elif e &lt; secret:\n        print(\"plus\", end=\" \")\n    else:\n        print(\"gagné\", end=\" \")</code></pre>",
+                "options": [
+                    "moins plus gagné",
+                    "plus moins gagné",
+                    "gagné",
+                    "moins moins gagné"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>L = [8, 5, 3, 5, 5]\nprint(L.index(5), L.count(5))</code></pre>",
+                "options": [
+                    "1 3",
+                    "4 3",
+                    "1 5",
+                    "2 3"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>pays = [[\"F\", \"France\"], [\"CH\", \"Suisse\"], [\"D\", \"Allemagne\"]]\nprint(pays[2][1])</code></pre>",
+                "options": [
+                    "D",
+                    "Allemagne",
+                    "CH",
+                    "Suisse"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Des tuples comme clés : qu'affiche ce programme ?<pre><code>d = {(2, 1): \"A\", (5, 2): \"B\", (1, 3): \"C\"}\nd[(4, 1)] = \"D\"\ndel d[(2, 1)]\nprint(len(d), d[(5, 2)])</code></pre>",
+                "options": [
+                    "3 A",
+                    "4 B",
+                    "Une erreur",
+                    "3 B"
+                ],
+                "answer": 3
+            },
+            {
+                "question": "Rendu de monnaie : qu'affiche ce programme ?<pre><code>pieces = [20, 10, 5, 2, 1]\nsomme = 48\nrendu = []\nfor p in pieces:\n    while somme &gt;= p:\n        rendu.append(p)\n        somme = somme - p\nprint(rendu)</code></pre>",
+                "options": [
+                    "[2, 0, 1, 1, 1]",
+                    "[20, 20, 5, 1, 1, 1]",
+                    "[20, 10, 5, 2, 1]",
+                    "[20, 20, 5, 2, 1]"
+                ],
+                "answer": 3
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>def f(x):\n    x = x + 1\n    return x\n\nx = 2\nprint(f(x), x)</code></pre>",
+                "options": [
+                    "3 2",
+                    "3 3",
+                    "2 3",
+                    "2 2"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>def calcul(a, b):\n    return a + b, a * b, a - b\n\nr = calcul(5, 2)\nprint(type(r), r[1])</code></pre>",
+                "options": [
+                    "<class 'tuple'> 10",
+                    "<class 'list'> 10",
+                    "<class 'int'> 10",
+                    "<class 'tuple'> 7"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Que faut-il mettre à la place de ____ pour vérifier qu'une liste est triée et afficher True False ?<pre><code>def verifie_trie(liste):\n    for i in range(len(liste) - 1):\n        if ____:\n            return False\n    return True\n\nprint(verifie_trie([0, 5, 8, 8, 9]), verifie_trie([8, 12, 4]))</code></pre>",
+                "options": [
+                    "liste[i] < liste[i + 1]",
+                    "liste[i] > liste[i + 1]",
+                    "liste[i] != liste[i + 1]",
+                    "liste[i] >= liste[i + 1]"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Conversion base 10 vers binaire : quelle ligne faut-il mettre à la place de ____ pour afficher 1101 ?<pre><code>def conv_base10_binaire(n10):\n    nbinaire = \"\"\n    quotient = 1\n    while quotient != 0:\n        quotient = n10 // 2\n        reste = n10 % 2\n        ____\n        n10 = quotient\n    return nbinaire\n\nprint(conv_base10_binaire(13))</code></pre>",
+                "options": [
+                    "nbinaire = nbinaire + str(reste)",
+                    "nbinaire = reste + nbinaire",
+                    "nbinaire = str(reste) + nbinaire",
+                    "nbinaire = str(quotient) + nbinaire"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Moyenne d'une colonne : qu'affiche ce programme ?<pre><code>t = [[\"beta\", 12, 11], [\"alpha\", 4, 6], [\"epsilon\", 14, 16]]\ns = 0\nfor ligne in t:\n    s += ligne[1]\nprint(s / len(t))</code></pre>",
+                "options": [
+                    "30",
+                    "10.0",
+                    "10",
+                    "11.0"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>with open(\"f.txt\", \"w\") as f:\n    f.write(\"Bonjour\")\nf = open(\"f.txt\", \"r\")\na = f.read(3)\nb = f.read()\nf.close()\nprint(a, b)</code></pre>",
+                "options": [
+                    "Bon Bonjour",
+                    "Bonjour Bonjour",
+                    "Bon jour",
+                    "Bon Bon"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Lecture d'un fichier CSV : qu'affiche ce programme ?<pre><code>import csv\n\nwith open(\"notes.csv\", \"w\") as f:\n    f.write(\"nom;maths\\nbeta;12\\nalpha;4\\n\")\nwith open(\"notes.csv\", \"r\") as f:\n    table = list(csv.reader(f, delimiter=\";\"))\nprint(table[1])</code></pre>",
+                "options": [
+                    "['beta', 12]",
+                    "['nom', 'maths']",
+                    "['beta', '12']",
+                    "['beta;12']"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Que faut-il mettre à la place de ____ pour tracer la courbe en reliant les points ?<pre><code>from matplotlib import pyplot\n\nx = [0, 1, 2, 3]\ny = [0, 1, 4, 9]\npyplot.____(x, y)\npyplot.show()</code></pre>",
+                "options": [
+                    "title",
+                    "scatter",
+                    "xlabel",
+                    "plot"
+                ],
+                "answer": 3
+            },
+            {
+                "question": "Quelle ligne faut-il mettre à la place de ____ pour obtenir les indices de la valeur et afficher [1, 3] ?<pre><code>def recherche_occurrences(table, valeur):\n    positions = []\n    for i in range(len(table)):\n        if table[i] == valeur:\n            ____\n    return positions\n\nprint(recherche_occurrences([4, 9, 6, 9], 9))</code></pre>",
+                "options": [
+                    "return i",
+                    "positions.append(table[i])",
+                    "positions.append(i)",
+                    "positions = [i]"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Recherche dichotomique : qu'affiche ce programme ?<pre><code>def recherche_dicho(table, valeur):\n    inf = 0\n    sup = len(table) - 1\n    while sup - inf &gt; 1:\n        milieu = (inf + sup) // 2\n        if table[milieu] &lt; valeur:\n            inf = milieu\n        else:\n            sup = milieu\n    if table[inf] == valeur:\n        return inf\n    elif table[sup] == valeur:\n        return sup\n    else:\n        return None\n\nt = [1, 3, 5, 8, 12, 20]\nprint(recherche_dicho(t, 8), recherche_dicho(t, 4))</code></pre>",
+                "options": [
+                    "8 None",
+                    "3 -1",
+                    "3 None",
+                    "4 None"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>def calcul_moyenne(table):\n    somme = 0\n    for i in range(len(table)):\n        somme = somme + table[i]\n    return somme / len(table)\n\nprint(calcul_moyenne([12, 11, 5, 8]))</code></pre>",
+                "options": [
+                    "9",
+                    "12.0",
+                    "36",
+                    "9.0"
+                ],
+                "answer": 3
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>from sympy import *\n\nx = symbols(\"x\")\nprint(diff(x**3, x))</code></pre>",
+                "options": [
+                    "3*x",
+                    "3*x**2",
+                    "x**2",
+                    "x**4/4"
+                ],
+                "answer": 1
+            }
+        ]
+    },
+    {
+        "titre": "Examen 9 (TD)",
+        "questions": [
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>print(0.1 + 0.2 == 0.3, 6 == 6.0)</code></pre>",
+                "options": [
+                    "True True",
+                    "True False",
+                    "False True",
+                    "False False"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>a = \"bonjour\"\nprint(a[1:4], a[0], len(a))</code></pre>",
+                "options": [
+                    "bon b 7",
+                    "onjo b 7",
+                    "onj b 6",
+                    "onj b 7"
+                ],
+                "answer": 3
+            },
+            {
+                "question": "Recherche du PGCD : qu'affiche ce programme ?<pre><code>a = 60\nb = 24\nr = b\nwhile r != 0:\n    pgcd = r\n    r = a % b\n    a = b\n    b = r\nprint(pgcd)</code></pre>",
+                "options": [
+                    "0",
+                    "6",
+                    "12",
+                    "24"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Quelles valeurs ce programme peut-il afficher ? (plusieurs réponses)<pre><code>from random import randint\nprint(randint(1, 3))</code></pre>",
+                "options": [
+                    "3",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                "answer": [
+                    0,
+                    1
+                ]
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>L = [4, 2, 7, 4]\ndel L[2]\nL.remove(4)\nprint(L)</code></pre>",
+                "options": [
+                    "[4, 2]",
+                    "[2, 4]",
+                    "[2]",
+                    "[4, 7]"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Minimum et toutes ses positions : qu'affiche ce programme ?<pre><code>l = [7, 2, 9, 2, 5]\nmini = l[0]\npositions = [0]\nfor i in range(1, len(l)):\n    if l[i] &lt; mini:\n        mini = l[i]\n        positions = [i]\n    elif l[i] == mini:\n        positions.append(i)\nprint(mini, positions)</code></pre>",
+                "options": [
+                    "2 [1]",
+                    "2 [0, 1, 3]",
+                    "2 [2, 4]",
+                    "2 [1, 3]"
+                ],
+                "answer": 3
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>d1 = {\"a\": 1, \"b\": 2}\nd2 = d1\nd3 = d1.copy()\nd1[\"a\"] = 9\nprint(d2[\"a\"], d3[\"a\"])</code></pre>",
+                "options": [
+                    "9 1",
+                    "1 1",
+                    "1 9",
+                    "9 9"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>s = 1.23 - 1\nprint(s == 0.23, round(s, 2) == 0.23)</code></pre>",
+                "options": [
+                    "True True",
+                    "False False",
+                    "True False",
+                    "False True"
+                ],
+                "answer": 3
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>x = 0\n\ndef f():\n    global x\n    x = x + 1\n    return x\n\nx = 2\nprint(f(), x)</code></pre>",
+                "options": [
+                    "3 2",
+                    "1 1",
+                    "1 2",
+                    "3 3"
+                ],
+                "answer": 3
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>def recherche(caractere, mot):\n    n = 0\n    for c in mot:\n        if c == caractere:\n            n += 1\n    return n\n\nprint(recherche(\"s\", \"mississippi\"), recherche(\"a\", \"mississippi\"))</code></pre>",
+                "options": [
+                    "4 0",
+                    "3 0",
+                    "4 None",
+                    "2 0"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Comparaison de deux réels à 10**-p près : que faut-il mettre à la place de ____ pour afficher True False ?<pre><code>def compare(n1, n2, p):\n    return ____\n\nprint(compare(0.3, 0.1 + 0.2, 5), compare(1, 5, 2))</code></pre>",
+                "options": [
+                    "n1 == n2",
+                    "abs(n1 - n2) > 10**p",
+                    "abs(n1 * 10**p - n2 * 10**p) < 1",
+                    "n1 * 10**p - n2 * 10**p < 1"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Conversion de la base b vers la base 10 : qu'affiche ce programme ?<pre><code>def conv(n_b, b):\n    n = 0\n    for c in n_b:\n        n = n * b + int(c)\n    return n\n\nprint(conv(\"234\", 5))</code></pre>",
+                "options": [
+                    "234",
+                    "69",
+                    "117",
+                    "45"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>with open(\"f.txt\", \"w\") as f:\n    f.write(\"un\")\nwith open(\"f.txt\", \"w\") as f:\n    f.write(\"deux\")\nwith open(\"f.txt\", \"r\") as f:\n    print(f.read())</code></pre>",
+                "options": [
+                    "un",
+                    "un\ndeux",
+                    "deux",
+                    "undeux"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>with open(\"f.txt\", \"w\") as f:\n    f.write(\"Bonjour\\nCa va?\\n\")\nwith open(\"f.txt\", \"r\") as f:\n    ligne = f.readline()\nprint(len(ligne))</code></pre>",
+                "options": [
+                    "15",
+                    "2",
+                    "8",
+                    "7"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Données d'un fichier CSV : qu'affiche ce programme ?<pre><code>import csv\n\nwith open(\"notes.csv\", \"w\") as f:\n    f.write(\"nom;maths\\nbeta;12\\nalpha;4\\n\")\nwith open(\"notes.csv\", \"r\") as f:\n    table = list(csv.reader(f, delimiter=\";\"))\nprint(table[1][1] + table[2][1], len(table))</code></pre>",
+                "options": [
+                    "16 3",
+                    "16 2",
+                    "124 3",
+                    "124 2"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Que faut-il mettre à la place de ____ pour nommer l'axe des ordonnées ?<pre><code>from matplotlib import pyplot\n\nx = [0, 1, 2, 3]\ny = [0, 1, 4, 9]\npyplot.plot(x, y)\npyplot.____(\"hauteur (m)\")\npyplot.show()</code></pre>",
+                "options": [
+                    "ylabel",
+                    "show",
+                    "xlabel",
+                    "title"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>def recherche_extremums(table):\n    maxi = table[0]\n    i_max = 0\n    mini = table[0]\n    i_min = 0\n    for i in range(len(table)):\n        if table[i] &gt; maxi:\n            maxi = table[i]\n            i_max = i\n        if table[i] &lt; mini:\n            mini = table[i]\n            i_min = i\n    return maxi, i_max, mini, i_min\n\nprint(recherche_extremums([7, 2, 9, 4]))</code></pre>",
+                "options": [
+                    "(9, 2, 2, 1)",
+                    "(9, 3, 2, 2)",
+                    "[9, 2, 2, 1]",
+                    "(2, 1, 9, 2)"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Recherche dichotomique : quelle ligne faut-il mettre à la place de ____ pour afficher 4 ?<pre><code>def recherche_dicho(table, valeur):\n    inf = 0\n    sup = len(table) - 1\n    while sup - inf &gt; 1:\n        milieu = (inf + sup) // 2\n        if table[milieu] &lt; valeur:\n            ____\n        else:\n            sup = milieu\n    if table[inf] == valeur:\n        return inf\n    elif table[sup] == valeur:\n        return sup\n    else:\n        return None\n\nprint(recherche_dicho([2, 4, 7, 10, 15, 21, 30], 15))</code></pre>",
+                "options": [
+                    "inf = milieu",
+                    "milieu = inf",
+                    "inf = valeur",
+                    "sup = milieu"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Moyenne avec coefficients : qu'affiche ce programme ?<pre><code>notes = [12, 16]\ncoefs = [1, 3]\ns = 0\nc = 0\nfor i in range(len(notes)):\n    s += notes[i] * coefs[i]\n    c += coefs[i]\nprint(s / c)</code></pre>",
+                "options": [
+                    "30.0",
+                    "13.0",
+                    "15.0",
+                    "14.0"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Qu'affiche ce programme ?<pre><code>from sympy import *\n\nx = symbols(\"x\")\nprint(solve(x**2 - 9, x))</code></pre>",
+                "options": [
+                    "x**2 - 9",
+                    "[-9, 9]",
+                    "[3]",
+                    "[-3, 3]"
+                ],
+                "answer": 3
+            }
+        ]
     }
 ]
